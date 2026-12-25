@@ -68,6 +68,14 @@ class MainActivity : Activity() {
             setLineSpacing(dp(3).toFloat(), 1f)
         })
 
+        page.addView(TextView(this).apply {
+            text = "Privacy: Present checks only which app is open. It cannot read messages, passwords, or screen text, and it sends no app activity off this phone. You can switch the service off anytime in Android Settings."
+            textSize = 13f
+            setTextColor(Color.rgb(75, 83, 105))
+            setLineSpacing(dp(3).toFloat(), 1f)
+            setPadding(dp(2), dp(16), dp(2), 0)
+        })
+
         val permissionCard = card()
         permissionCard.addView(TextView(this).apply {
             text = "APP OPEN REMINDERS"

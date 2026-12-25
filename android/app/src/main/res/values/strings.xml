@@ -1,3 +1,3 @@
 <resources>
-    <string name="accessibility_service_description">Shows a brief mindful pause when you open apps you selected.</string>
+    <string name="accessibility_service_description">Present only checks which app is currently open so it can show your reminder for apps you selected. It does not read screen text, messages, passwords, or other content, and it does not send app activity off your phone. Turn this service off anytime in Accessibility settings.</string>
 </resources>
