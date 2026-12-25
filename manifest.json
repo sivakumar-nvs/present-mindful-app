@@ -1,0 +1,9 @@
+{
+  "name": "Present — mindful screen time",
+  "short_name": "Present",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f5ef",
+  "theme_color": "#f6f5ef",
+  "icons": []
+}
