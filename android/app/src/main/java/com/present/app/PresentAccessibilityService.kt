@@ -97,7 +97,7 @@ class PresentAccessibilityService : AccessibilityService() {
             gravity = Gravity.CENTER
             setTextColor(Color.WHITE)
             typeface = Typeface.create("sans-serif", Typeface.BOLD)
-            background = rounded(Color.rgb(56, 57, 78), dp(26).toFloat())
+            setBackground(rounded(Color.rgb(56, 57, 78), dp(26).toFloat()))
             elevation = dp(8).toFloat()
         }
         val logoBox = LinearLayout.LayoutParams(dp(112), dp(112)).apply { bottomMargin = dp(32) }
@@ -133,7 +133,7 @@ class PresentAccessibilityService : AccessibilityService() {
             typeface = Typeface.create("sans-serif", Typeface.BOLD)
             gravity = Gravity.CENTER
             setTextColor(Color.WHITE)
-            background = rounded(Color.rgb(27, 78, 255), dp(40).toFloat())
+            setBackground(rounded(Color.rgb(27, 78, 255), dp(40).toFloat()))
             minHeight = dp(64)
             isClickable = true
             isFocusable = true
@@ -147,7 +147,7 @@ class PresentAccessibilityService : AccessibilityService() {
             typeface = Typeface.create("sans-serif-medium", Typeface.NORMAL)
             gravity = Gravity.CENTER
             setTextColor(Color.WHITE)
-            background = rounded(0x263F65FF, dp(22).toFloat())
+            setBackground(rounded(0x263F65FF, dp(22).toFloat()))
             minHeight = dp(58)
             isClickable = true
             isFocusable = true
